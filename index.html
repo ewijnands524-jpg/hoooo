@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PRODESIGN.CAT · Disseny conceptual d'automoció, modelatge 3D, prototipatge i visualització digital.">
+  <meta name="theme-color" content="#101923">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ca_ES">
+  <meta property="og:site_name" content="PRODESIGN.CAT">
+  <meta property="og:title" content="PRODESIGN.CAT — De la idea a la forma">
+  <meta property="og:description" content="Disseny, tecnologia i enginyeria aplicats a l'automoció.">
+  <meta property="og:image" content="assets--social.webp">
+  <title>PRODESIGN.CAT — Disseny d'automoció i prototips</title>
+  <link rel="icon" href="assets--favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="webprojecte.css">
+  <script src="webprojecte.js" defer></script>
+  <link rel="stylesheet" href="carousel--cotxes.css">
+  <script type="module" src="carousel--carrusel.js"></script>
+<link rel="stylesheet" href="./preferencia-galetes.css">
+</head>
+<body>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v17m-6-6 6 6 6-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V4m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24"><path d="m4 20 1-5L16 4l4 4L9 19l-5 1ZM13 7l4 4M3 23h18"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm0 10 9-5M12 12 3 7m9 5v10"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><path d="m4 17 10-10 3 3L7 20H4v-3ZM12 5l3-3 7 7-3 3M5 8l-3-3 3-3 4 4M15 15l6 6"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 4 13 8-13 8V4Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  </defs></svg>
+  <a class="skip" href="#contingut">Salta al contingut</a>
+  <header class="header" id="header">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <div class="wrap nav-wrap">
+      <a href="#inici" class="logo" aria-label="PRODESIGN.CAT, inici"><span class="brand-mark" aria-hidden="true"></span>PRO<span class="brand-blue">DESIGN</span><small>.CAT</small></a>
+      <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Obrir menú" aria-expanded="false" aria-controls="navigation" hidden><svg><use href="#i-menu"/></svg></button>
+      <nav id="navigation" aria-label="Navegació principal">
+        <a href="#inici" aria-current="location">Inici</a><a href="#serveis">Serveis</a><a href="#projectes">Projectes</a><a href="#proces">Procés</a><a href="#empresa">Empresa</a><a class="nav-cta" href="#contacte">Contacte <svg><use href="#i-up-right"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="contingut">
+    <section class="hero" id="inici" aria-label="Presentació">
+      <div class="hero-visual" aria-hidden="true">
+        <img class="hero-img is-active" src="assets--concept.webp" width="1920" height="717" alt="" fetchpriority="high">
+        <img class="hero-img" data-src="assets--design.webp" width="1920" height="717" alt="" >
+        <img class="hero-img" data-src="assets--prototype.webp" width="1920" height="717" alt="">
+        <img class="hero-img" data-src="assets--wireframe.webp" width="1920" height="720" alt="">
+        <video id="hero-video" class="hero-img hero-video" data-src="assets--portada.mp4" width="1920" height="720" preload="none" muted loop playsinline disablepictureinpicture tabindex="-1" aria-hidden="true"></video>
+      </div>
+      <div class="hero-shade"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="kicker"><span></span> AUTOMOTIVE DESIGN / ENGINEERING</p>
+          <h1>Imaginem<br>el futur.<br><em>Dissenyem<br>la mobilitat.</em></h1>
+          <p class="hero-description">De l'esbós inicial al prototip. Disseny, tecnologia i precisió per donar forma a noves idees d'automoció.</p>
+          <div class="actions"><a class="btn primary" href="#projectes">Explorar projectes <svg><use href="#i-up-right"/></svg></a><a class="btn outline" href="#serveis">Els nostres serveis <svg><use href="#i-arrow"/></svg></a></div>
+        </div>
+        <div class="hero-footer">
+          <a class="scroll-link" href="#filosofia"><span class="scroll-icon"><svg><use href="#i-down"/></svg></span> DESCOBREIX MÉS</a>
+          <div class="hero-index"><span id="slide-number">01</span><span class="muted" id="slide-total"> / 04</span><span class="slide-divider"></span><span id="slide-label">Disseny conceptual</span><small id="slide-credit">Imatge generada amb IA</small></div>
+          <div class="carousel-controls" id="carousel-controls" hidden>
+            <div class="dots" role="group" aria-label="Imatges de portada"><button data-slide="0" aria-label="Imatge 1: concepte" aria-pressed="true"></button><button data-slide="1" aria-label="Imatge 2: disseny" aria-pressed="false"></button><button data-slide="2" aria-label="Imatge 3: prototip" aria-pressed="false"></button><button data-slide="3" aria-label="Imatge 4: modelatge" aria-pressed="false"></button></div>
+            <button id="slide-prev" class="icon-btn" aria-label="Imatge anterior"><svg><use href="#i-left"/></svg></button><button id="slide-next" class="icon-btn" aria-label="Imatge següent"><svg><use href="#i-right"/></svg></button><button id="slide-play" class="icon-btn" aria-label="Reproduir vídeo de portada" title="Reproduir vídeo de portada" aria-pressed="false" aria-controls="hero-video"><svg><use href="#i-play"/></svg></button>
+          </div>
+          <span id="carousel-status" class="sr-only" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+    <section id="filosofia" class="section intro light">
+      <div class="wrap intro-grid reveal"><div><p class="eyebrow">01 / FILOSOFIA</p><h2>De la imaginació<br>a la <em>realitat.</em></h2></div><div class="intro-copy"><p class="lead">El disseny és el punt de trobada entre creativitat i enginyeria.</p><p>A PRODESIGN.CAT entenem l'automoció com una combinació de disseny, tecnologia i coneixements tècnics. Transformem idees en conceptes i representacions físiques o digitals.</p><a class="text-link" href="#empresa">Descobreix el projecte <svg><use href="#i-up-right"/></svg></a></div></div>
+      <div class="wrap discipline-bar" aria-label="Àmbits de treball"><span>01 / CONCEPTE</span><span>02 / GEOMETRIA</span><span>03 / PROTOTIP</span><span>04 / VISUALITZACIÓ</span></div>
+    </section>
+    <section class="section dark services" id="serveis">
+      <div class="wrap"><div class="section-head reveal"><div><p class="eyebrow">02 / QUÈ FEM</p><h2>Precisió en<br><em>cada fase.</em></h2></div><p>Quatre disciplines connectades per transformar una idea en una proposta visual i tècnica coherent.</p></div>
+      <div class="service-grid">
+        <details class="service reveal"><summary><span class="service-top"><span>01 / CONCEPTE</span><svg class="service-icon"><use href="#i-pencil"/></svg></span><h3>Disseny conceptual</h3><span class="service-desc">Esbossos, identitat i exploració de formes.</span><span class="service-more">Descobrir servei <svg><use href="#i-plus"/></svg></span></summary><div class="service-detail"><p>Definició de proporcions, llenguatge visual i alternatives de disseny.</p><ul><li>Recerca visual i necessitats.</li><li>Esbossos i propostes de forma.</li><li>Selecció i refinament del concepte.</li></ul><a href="#contacte" data-service="Disseny conceptual" class="text-link">Consultar servei <svg><use href="#i-arrow"/></svg></a></div></details>
+        <details class="service reveal"><summary><span class="service-top"><span>02 / GEOMETRIA</span><svg class="service-icon"><use href="#i-cube"/></svg></span><h3>Modelatge 3D</h3><span class="service-desc">Geometries digitals i estudi de superfícies.</span><span class="service-more">Descobrir servei <svg><use href="#i-plus"/></svg></span></summary><div class="service-detail"><p>Construcció digital del concepte per estudiar-ne les dimensions i les superfícies.</p><ul><li>Volums i proporcions.</li><li>Geometria tridimensional.</li><li>Revisió i ajust del model.</li></ul><a href="#contacte" data-service="Modelatge 3D" class="text-link">Consultar servei <svg><use href="#i-arrow"/></svg></a></div></details>
+        <details class="service reveal"><summary><span class="service-top"><span>03 / MATERIAL</span><svg class="service-icon"><use href="#i-tool"/></svg></span><h3>Prototipatge</h3><span class="service-desc">Representació i avaluació de propostes.</span><span class="service-more">Descobrir servei <svg><use href="#i-plus"/></svg></span></summary><div class="service-detail"><p>Representació física o digital per comprovar el disseny i detectar millores.</p><ul><li>Definició del tipus de prototip.</li><li>Preparació de la geometria.</li><li>Revisió i iteració.</li></ul><a href="#contacte" data-service="Creació de prototips" class="text-link">Consultar servei <svg><use href="#i-arrow"/></svg></a></div></details>
+        <details class="service reveal"><summary><span class="service-top"><span>04 / IMATGE</span><svg class="service-icon"><use href="#i-eye"/></svg></span><h3>Visualització digital</h3><span class="service-desc">Materials, il·luminació i presentació visual.</span><span class="service-more">Descobrir servei <svg><use href="#i-plus"/></svg></span></summary><div class="service-detail"><p>Renderitzats i composicions per comunicar el concepte de manera clara.</p><ul><li>Materials i acabats visuals.</li><li>Composició i il·luminació.</li><li>Presentació del resultat.</li></ul><a href="#contacte" data-service="Visualització digital" class="text-link">Consultar servei <svg><use href="#i-arrow"/></svg></a></div></details>
+      </div></div>
+    </section>
+    <section class="section light projects" id="projectes"><div class="wrap">
+      <div class="section-head reveal"><div><p class="eyebrow">03 / PORTAFOLIS VISUAL</p><h2>Idees que<br><em>prenen forma.</em></h2></div><p>Una galeria de referències per explorar proporcions, superfícies i llenguatges de disseny. No representa treballs reals de l'empresa.</p></div>
+      <section class="auto-carousel" id="cotxes-3d" aria-label="Carrusel de cotxes esportius en 3D">
+        <div class="auto-view" tabindex="0" aria-label="Cotxes en 3D. Fletxes esquerra i dreta per canviar de model.">
+          <div class="auto-webgl" aria-hidden="true"></div>
+          <img class="auto-fallback" src="carousel--assets--ferrari-vermell.webp" alt="Render del Ferrari 458 Italia en vermell" width="1400" height="760" loading="lazy" decoding="async">
+        </div>
+        <div class="auto-controls" hidden role="group" aria-label="Controls del carrusel de cotxes">
+          <button type="button" class="auto-button" data-auto-prev aria-label="Cotxe anterior"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+          <div class="auto-dots" role="group" aria-label="Tria un cotxe">
+            <button type="button" data-auto-dot="0" aria-label="Ferrari 458 Italia" aria-pressed="true"><span></span></button>
+            <button type="button" data-auto-dot="1" aria-label="Porsche 911 Carrera 4S" aria-pressed="false"><span></span></button>
+            <button type="button" data-auto-dot="2" aria-label="Car Concept" aria-pressed="false"><span></span></button>
+          </div>
+          <button type="button" class="auto-button" data-auto-next aria-label="Cotxe següent"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+          <span class="auto-divider" aria-hidden="true"></span>
+          <button type="button" class="auto-button auto-pause" data-auto-pause aria-label="Pausa l’animació" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="auto-pause-bars" d="M9 5v14m6-14v14"/><path class="auto-play-triangle" d="m9 5 10 7-10 7Z"/></svg></button>
+          <button type="button" class="auto-button" data-auto-replay aria-label="Repeteix l’entrada"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+        </div>
+        <p class="auto-name" data-auto-name aria-hidden="true">Ferrari 458 Italia</p>
+        <span class="auto-sr" role="status" aria-live="polite" aria-atomic="true" data-auto-status></span>
+      </section>
+      <details class="auto-credit"><summary>Crèdits dels models 3D</summary>
+        <p>Ferrari 458 Italia: <a href="https://threejs.org/examples/webgl_materials_car.html">vicent091036</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Porsche 911 Carrera 4S: <a href="https://sketchfab.com/3d-models/free-porsche-911-carrera-4s-d01b254483794de3819786d93e0e1ebf">Karol Miklas / Lionsharp Studios</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). Car Concept: <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept">Eric Chadwick / Darmstadt Graphics Group</a>, a partir d’un model de Unity Fan (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+        <p>Models adaptats: malles i textures optimitzades, materials i acabats ajustats i renderitzats per al carrusel. Són referències visuals, no projectes de PRODESIGN.CAT ni col·laboracions amb les marques.</p>
+      </details>
+      <div class="filter-bar" id="filters" hidden><div class="filters" role="group" aria-label="Filtra les referències"><button data-filter="all" aria-pressed="true">Tots</button><button data-filter="concept" aria-pressed="false">Conceptes</button><button data-filter="design" aria-pressed="false">Disseny</button><button data-filter="prototype" aria-pressed="false">Prototips</button></div><span id="filter-count" role="status">03 referències</span></div>
+      <div class="project-grid" id="project-grid">
+        <article class="project reveal" data-category="concept" data-gallery="concept,detail,sketch,wireframe"><a class="project-link" href="assets--concept.webp"><div class="project-media"><img src="assets--concept.webp" alt="Vehicle esportiu conceptual blau en un estudi fosc" width="1920" height="717" loading="lazy" decoding="async"><span class="image-tag">IMATGE GENERADA AMB IA</span><span class="project-arrow"><svg><use href="#i-up-right"/></svg></span></div><div class="project-caption"><span class="eyebrow">01 / DISSENY CONCEPTUAL</span><h3>Electric Concept</h3></div></a><p class="project-description">Estudi visual d'una possible mobilitat elèctrica amb proporcions esportives i línies aerodinàmiques.</p></article>
+        <article class="project reveal" data-category="design" data-gallery="design,detail,sketch"><a class="project-link" href="assets--design.webp"><div class="project-media"><img src="assets--design.webp" alt="Perfil d'un automòbil esportiu platejat davant una estructura de formigó" width="1920" height="717" loading="lazy" decoding="async"><span class="image-tag">IMATGE GENERADA AMB IA</span><span class="project-arrow"><svg><use href="#i-up-right"/></svg></span></div><div class="project-caption"><span class="eyebrow">02 / DISSENY EXTERIOR</span><h3>Automotive Design</h3></div></a><p class="project-description">Exploració de superfícies, proporcions i elements visuals per construir una identitat diferenciada.</p></article>
+        <article class="project reveal" data-category="prototype" data-gallery="prototype,studio,wireframe"><a class="project-link" href="assets--prototype.webp"><div class="project-media"><img src="assets--prototype.webp" alt="Vehicle esportiu conceptual de color coure en un estudi" width="1920" height="717" loading="lazy" decoding="async"><span class="image-tag">IMATGE GENERADA AMB IA</span><span class="project-arrow"><svg><use href="#i-up-right"/></svg></span></div><div class="project-caption"><span class="eyebrow">03 / DESENVOLUPAMENT</span><h3>Performance Prototype</h3></div></a><p class="project-description">Referència visual per estudiar l'aerodinàmica i la forma d'un possible prototip d'alt rendiment.</p></article>
+      </div><p class="note">Les imatges locals són visuals fotorealistes generats amb IA per a aquesta web. No són fotografies documentals, instal·lacions ni projectes reals de PRODESIGN.CAT.</p>
+      <details class="reference-photos"><summary>Fotografies externes de referència (Unsplash)</summary><p>En obrir aquests enllaços sortiràs del lloc. Les fotografies no són projectes de PRODESIGN.CAT.</p><div class="external-links"><a href="https://unsplash.com/photos/a-dark-gray-electric-car-parked-outdoors-MRzLPU3AL0c" target="_blank" rel="noopener noreferrer">Vehicle elèctric · timou turner <svg><use href="#i-up-right"/></svg></a><a href="https://unsplash.com/photos/a-red-sports-car-parked-in-a-dark-studio-bZRqT3tvryk" target="_blank" rel="noopener noreferrer">Esportiu en estudi · Moses Malik Roldan <svg><use href="#i-up-right"/></svg></a><a href="https://unsplash.com/photos/close-up-of-a-dark-sports-car-headlight-at-night-91tNfpY3kzo" target="_blank" rel="noopener noreferrer">Detall de far · Titi Iaru <svg><use href="#i-up-right"/></svg></a></div></details>
+    </div></section>
+    <section class="section dark process" id="proces"><div class="wrap"><div class="section-head reveal"><div><p class="eyebrow">04 / METODOLOGIA</p><h2>Un procés.<br><em>Quatre etapes.</em></h2></div><p>Del plantejament inicial a la representació del resultat. Cada etapa permet revisar i evolucionar la proposta.</p></div>
+      <div class="process-layout"><div class="process-list" id="process-list">
+        <details class="stage" open data-stage="0" data-image="sketch"><summary><span class="stage-number">01</span><span>Idea</span><svg><use href="#i-plus"/></svg></summary><div class="stage-body"><p>Definim necessitats, objectius i concepte inicial. Explorem referències i possibilitats abans de fixar una direcció.</p></div></details>
+        <details class="stage" data-stage="1" data-image="design"><summary><span class="stage-number">02</span><span>Disseny</span><svg><use href="#i-plus"/></svg></summary><div class="stage-body"><p>Esbossos i estudis de formes per donar identitat a la proposta i seleccionar les línies principals.</p></div></details>
+        <details class="stage" data-stage="2" data-image="wireframe"><summary><span class="stage-number">03</span><span>Modelatge</span><svg><use href="#i-plus"/></svg></summary><div class="stage-body"><p>Construcció digital de volums i superfícies per estudiar geometries i proporcions.</p></div></details>
+        <details class="stage" data-stage="3" data-image="studio"><summary><span class="stage-number">04</span><span>Prototip</span><svg><use href="#i-plus"/></svg></summary><div class="stage-body"><p>Representació física o digital de la proposta i revisió del resultat per identificar possibles ajustos.</p></div></details>
+      </div><figure class="process-figure reveal"><img id="stage-image" src="assets--sketch.webp" width="1920" height="720" alt="Esbossos de vehicles sobre una taula de disseny (imatge generada)" loading="lazy"><figcaption><span id="stage-caption">01 / IDEA</span><span>IMATGE GENERADA AMB IA</span></figcaption><div class="stage-meter" aria-hidden="true"><span id="stage-progress"></span></div></figure></div>
+    </div></section>
+    <section class="section light about" id="empresa"><div class="wrap about-grid reveal"><figure class="about-figure"><img src="assets--studio.webp" alt="Estudi de disseny conceptual amb un model d'argila i una pantalla CAD (imatge generada)" width="1920" height="717" loading="lazy"><figcaption>ESTUDI DE FORMA / IMATGE GENERADA</figcaption></figure><div><p class="eyebrow">05 / PRODESIGN.CAT</p><h2>Creativitat<br>amb <em>criteri tècnic.</em></h2><p class="lead">El disseny és el punt de partida de la innovació.</p><p>PRODESIGN.CAT és un projecte orientat al disseny d'automoció i al desenvolupament de prototips. La nostra filosofia combina creativitat, coneixements tècnics i eines digitals.</p><div class="values"><span><svg><use href="#i-check"/></svg> Innovació i creativitat</span><span><svg><use href="#i-check"/></svg> Precisió en el disseny</span><span><svg><use href="#i-check"/></svg> Tecnologia i desenvolupament</span></div><a class="btn primary" href="#contacte">Parlem del teu projecte <svg><use href="#i-up-right"/></svg></a></div></div></section>
+    <section class="cta dark"><div class="wrap cta-inner reveal"><div><p class="eyebrow">EL FUTUR COMENÇA AMB UNA IDEA</p><h2>Què podem<br><em>imaginar junts?</em></h2></div><a class="btn primary" href="#contacte">Inicia el teu projecte <svg><use href="#i-up-right"/></svg></a></div></section>
+    <section class="section light contact" id="contacte"><div class="wrap contact-grid"><div class="reveal"><p class="eyebrow">06 / CONTACTE</p><h2>Construïm la<br>pròxima <em>idea.</em></h2><p class="lead">Explica'ns què tens al cap.</p><p>El correu electrònic, l'adreça i les dades del titular encara estan pendents de confirmar.</p><div class="contact-notice"><strong>Formulari en preparació</strong><p id="form-notice">L'enviament està desactivat fins que es configuri un servidor i es completi la informació de privacitat. No s'enviaran ni es desaran les teves dades.</p></div></div>
+      <form class="contact-form reveal" id="contact-form" method="post" action="enviar.php" data-enabled="false" aria-describedby="form-notice">
+        <div class="form-heading"><span>01 / LA TEVA CONSULTA</span><span>* Camps obligatoris</span></div>
+        <div class="form-row"><div class="field"><label for="name">Nom *</label><input id="name" name="name" autocomplete="name" placeholder="El teu nom" required minlength="2" maxlength="100" aria-describedby="name-error"><span class="field-error" id="name-error"></span></div><div class="field"><label for="email">Correu electrònic *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="nom@exemple.com" required maxlength="254" aria-describedby="email-error"><span class="field-error" id="email-error"></span></div></div>
+        <div class="field"><label for="subject">Tipus de projecte *</label><select name="subject" id="subject" required aria-describedby="subject-error"><option value="">Selecciona un servei</option><option>Disseny conceptual</option><option>Modelatge 3D</option><option>Creació de prototips</option><option>Visualització digital</option><option>Altres consultes</option></select><span class="field-error" id="subject-error"></span></div>
+        <div class="field"><label for="message">Missatge *</label><textarea id="message" name="message" rows="6" required minlength="10" maxlength="2000" placeholder="Explica'ns la teva idea..." aria-describedby="message-error char-count"></textarea><div class="field-bottom"><span class="field-error" id="message-error"></span><span id="char-count">0 / 2000</span></div></div>
+        <div class="honeypot" aria-hidden="true"><label for="website">Deixa aquest camp buit</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <button id="form-submit" class="btn primary form-submit" type="submit" disabled><span id="submit-label">Validar consulta</span><svg><use href="#i-up-right"/></svg></button><noscript><p>Cal JavaScript per validar aquesta consulta de demostració. No es pot enviar.</p></noscript><p id="form-feedback" role="status" aria-live="polite"></p>
+        <a class="text-link" href="#privacitat">Informació de privacitat <svg><use href="#i-arrow"/></svg></a>
+      </form>
+    </div></section>
+  </main>
+  <footer class="footer dark"><div class="wrap footer-grid"><div><a href="#inici" class="logo" aria-label="PRODESIGN.CAT, inici"><span class="brand-mark" aria-hidden="true"></span>PRO<span class="brand-blue">DESIGN</span><small>.CAT</small></a><p>Automotive design, engineering &amp; prototypes.</p></div><div><h3>Explora</h3><a href="#serveis">Serveis</a><a href="#projectes">Projectes</a><a href="#proces">Procés</a><a href="#empresa">Empresa</a></div><div><h3>Informació</h3><a href="#contacte">Contacte</a><a href="#privacitat" data-legal>Privacitat</a><a href="#galetes" data-legal>Galetes</a><a href="#avis-legal" data-legal>Avís legal</a></div></div>
+    <div class="wrap legal-notes"><details id="privacitat"><summary>Privacitat</summary><p>Aquesta versió no envia ni emmagatzema les dades del formulari. Abans d'activar-lo cal completar la identitat del responsable, les finalitats, la base jurídica, els terminis i els drets de les persones usuàries. El servidor d'allotjament pot gestionar registres tècnics segons la seva configuració.</p></details><details id="galetes"><summary>Galetes i emmagatzematge</summary><p>Aquesta versió no utilitza galetes publicitàries ni d’analítica. Quan prems «Acceptar» a l’avís, es desa una galeta pròpia de preferència durant 180 dies per no tornar-lo a mostrar. L’avís no impedeix navegar. Els enllaços externs són opcionals i poden aplicar les seves pròpies polítiques.</p></details><details id="avis-legal"><summary>Avís legal</summary><p>Informació pendent de completar amb les dades reals del titular, les dades identificatives i les condicions d'ús abans de publicar la web.</p></details></div>
+    <div class="wrap footer-bottom"><span>© <span id="current-year">2026</span> PRODESIGN.CAT</span><a href="#inici">Tornar a l'inici <svg><use href="#i-up"/></svg></a></div>
+  </footer>
+  <a id="back-top" class="back-top" href="#inici" aria-label="Tornar a l'inici" hidden><svg><use href="#i-up"/></svg></a>
+  <dialog id="project-modal" class="project-modal" aria-labelledby="modal-title"><div class="modal-top"><span class="eyebrow">PORTAFOLIS / IMATGE GENERADA AMB IA</span><button class="icon-btn" data-close aria-label="Tancar galeria" autofocus><svg><use href="#i-close"/></svg></button></div><div class="modal-grid"><div class="gallery"><button class="gallery-main" id="expand-image" aria-label="Ampliar imatge a tota la finestra"><img id="modal-image" src="assets--concept.webp" width="1920" height="717" alt="Visual conceptual generat amb IA"><span class="expand-label"><svg><use href="#i-expand"/></svg> Ampliar</span></button><div class="gallery-controls"><button class="icon-btn" id="image-prev" aria-label="Imatge anterior de la galeria"><svg><use href="#i-left"/></svg></button><span id="image-count" aria-live="polite"></span><div id="thumbnails" class="thumbnails" role="group" aria-label="Miniatures"></div><button class="icon-btn" id="image-next" aria-label="Imatge següent de la galeria"><svg><use href="#i-right"/></svg></button></div></div><div class="modal-copy"><p class="eyebrow" id="modal-category"></p><h2 id="modal-title"></h2><p id="modal-text"></p><p class="note">Visuals generats amb IA; no acrediten un projecte real.</p><a class="btn primary" id="modal-contact" href="#contacte">Consulta un projecte <svg><use href="#i-up-right"/></svg></a></div></div><details class="compare" id="visual-comparison"><summary>Comparar color i blanc i negre</summary><p>La mateixa imatge generada amb dos tractaments fotogràfics. No és un abans i després d'un projecte real.</p><div class="compare-media"><img id="compare-base" src="assets--concept.webp" width="1920" height="717" alt="Tractament visual del vehicle"><img id="compare-overlay" src="assets--concept.webp" width="1920" height="717" alt="Versió en blanc i negre de la mateixa imatge"><span class="compare-divider" aria-hidden="true"></span><span class="compare-tag compare-left">BLANC I NEGRE</span><span class="compare-tag compare-right">COLOR</span></div><label for="compare-range">Percentatge de blanc i negre visible</label><div class="compare-input"><input type="range" id="compare-range" min="0" max="100" value="50"><output id="compare-value" for="compare-range">50%</output></div></details><div class="modal-bottom"><button class="btn outline" id="project-prev"><svg><use href="#i-left"/></svg> Referència anterior</button><span id="project-count" aria-live="polite"></span><button class="btn outline" id="project-next">Referència següent <svg><use href="#i-right"/></svg></button></div></dialog>
+  <dialog id="lightbox" class="lightbox" aria-label="Imatge ampliada"><button class="icon-btn lightbox-close" data-close aria-label="Tancar imatge ampliada" autofocus><svg><use href="#i-close"/></svg></button><img id="lightbox-image" src="assets--concept.webp" width="1920" height="717" alt="Visual ampliat generat amb IA"><div class="lightbox-controls"><button class="icon-btn" id="light-prev" aria-label="Imatge anterior"><svg><use href="#i-left"/></svg></button><span id="light-count" aria-live="polite"></span><button class="icon-btn" id="light-next" aria-label="Imatge següent"><svg><use href="#i-right"/></svg></button></div></dialog>
+<aside id="cookie-preference-notice" aria-label="Avís de galetes" hidden>
+  <div><strong>Galetes</strong>
+  <p>No fem servir galetes publicitàries ni d’analítica. Si prems «Acceptar», només recordarem que has vist aquest avís. <a href="#galetes">Més informació</a>.</p></div>
+  <button type="button" id="cookie-preference-accept">Acceptar</button>
+</aside>
+<script defer src="./preferencia-galetes.js"></script>
+</body>
+</html>
+

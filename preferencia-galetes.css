@@ -1,0 +1,8 @@
+#cookie-preference-notice[hidden]{display:none}
+#cookie-preference-notice{display:flex;align-items:center;gap:1rem;position:fixed;z-index:10000;bottom:max(1rem,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(42rem,calc(100% - 2rem));box-sizing:border-box;padding:.9rem 1rem;background:#111b26;color:#fff;border:1px solid #71869a;border-radius:.75rem;box-shadow:0 .5rem 2rem #03101a9c;line-height:1.45}
+#cookie-preference-notice strong{display:block;color:#fff;font-size:1rem}
+#cookie-preference-notice p{margin:.25rem 0 0;color:#e3edf6;font-size:.9rem}
+#cookie-preference-notice a{color:#a7eff8;text-decoration:underline}
+#cookie-preference-accept{flex:none;padding:.6rem 1rem;min-height:44px;border:0;border-radius:.4rem;background:#ffb079;color:#151c25;font:inherit;font-weight:700;cursor:pointer}
+#cookie-preference-notice :focus-visible{outline:2px solid #a7eff8;outline-offset:3px}
+@media(max-width:500px){#cookie-preference-notice{align-items:flex-start;flex-direction:column;gap:.55rem}#cookie-preference-accept{align-self:flex-end}}
